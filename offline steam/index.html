@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Obsidian Store | متجر اوبسيديان</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+
+<style>
+body{
+  margin:0;
+  font-family:'Cairo',sans-serif;
+  background:#0f0f0f;
+  color:white;
+}
+header{
+  background:linear-gradient(90deg,#1a0000,#300000);
+  padding:20px;
+  text-align:center;
+  font-size:28px;
+  font-weight:bold;
+  color:#ff2e2e;
+  letter-spacing:2px;
+  box-shadow:0 0 20px #ff000033;
+}
+.search-box{
+  text-align:center;
+  margin:20px;
+}
+.search-box input{
+  width:60%;
+  max-width:400px;
+  padding:10px;
+  border-radius:8px;
+  border:none;
+  outline:none;
+  font-size:16px;
+  background:#1a0000;
+  color:white;
+  box-shadow:0 0 10px #ff000033;
+}
+.container{
+  display:grid;
+  grid-template-columns:repeat(auto-fill,minmax(200px,1fr));
+  gap:20px;
+  padding:30px;
+}
+.game-card{
+  background:#1a0000;
+  border-radius:12px;
+  overflow:hidden;
+  box-shadow:0 0 15px #ff000022;
+  transition:0.3s;
+  text-align:center;
+}
+.game-card:hover{
+  transform:scale(1.05);
+  box-shadow:0 0 20px #ff000055;
+}
+.game-card img{
+  width:100%;
+  height:250px;
+  object-fit:cover;
+}
+.game-content{
+  padding:10px;
+}
+.price{
+  color:#ff4d4d;
+  font-weight:bold;
+  margin-top:5px;
+}
+footer{
+  text-align:center;
+  padding:15px;
+  background:#140000;
+  color:#888;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+Obsidian Store | متجر اوبسيديان
+</header>
+
+<div class="search-box">
+<input type="text" id="searchInput" placeholder="ابحث عن لعبة..." onkeyup="searchGames()">
+</div>
+
+<div class="container">
+
+<!-- Elden Ring -->
+<div class="game-card">
+<img src="https://cdn.cloudflare.steamstatic.com/steam/apps/1245620/header.jpg">
+<div class="game-content">
+<h3>Elden Ring</h3>
+<div class="price">السعر: 3000 د.ع</div>
+</div>
+</div>
+
+<!-- Hollow Knight -->
+<div class="game-card">
+<img src="https://cdn.cloudflare.steamstatic.com/steam/apps/367520/header.jpg">
+<div class="game-content">
+<h3>Hollow Knight</h3>
+<div class="price">السعر: 2000 د.ع</div>
+</div>
+</div>
+
+<!-- The Witcher 1 -->
+<div class="game-card">
+<img src="https://cdn.cloudflare.steamstatic.com/steam/apps/20900/header.jpg">
+<div class="game-content">
+<h3>The Witcher: Enhanced Edition</h3>
+<div class="price">السعر: 1000 د.ع</div>
+</div>
+</div>
+
+<!-- The Witcher 2 -->
+<div class="game-card">
+<img src="https://cdn.cloudflare.steamstatic.com/steam/apps/20920/header.jpg">
+<div class="game-content">
+<h3>The Witcher 2: Assassins of Kings</h3>
+<div class="price">السعر: 2000 د.ع</div>
+</div>
+</div>
+
+<!-- The Witcher 3 -->
+<div class="game-card">
+<img src="https://cdn.cloudflare.steamstatic.com/steam/apps/292030/header.jpg">
+<div class="game-content">
+<h3>The Witcher 3</h3>
+<div class="price">السعر: 3000 د.ع</div>
+</div>
+</div>
+
+<!-- Resident Evil 2 -->
+<div class="game-card">
+<img src="https://cdn.cloudflare.steamstatic.com/steam/apps/883710/header.jpg">
+<div class="game-content">
+<h3>Resident Evil 2</h3>
+<div class="price">السعر: 3000 د.ع</div>
+</div>
+</div>
+
+<!-- Resident Evil Series -->
+<div class="game-card"><img src="https://cdn.cloudflare.steamstatic.com/steam/apps/339340/header.jpg"><div class="game-content"><h3>Resident Evil 0</h3><div class="price">السعر: 1000 د.ع</div></div></div>
+<div class="game-card"><img src="https://cdn.cloudflare.steamstatic.com/steam/apps/304240/header.jpg"><div class="game-content"><h3>Resident Evil HD Remaster</h3><div class="price">السعر: 1000 د.ع</div></div></div>
+<div class="game-card"><img src="https://cdn.cloudflare.steamstatic.com/steam/apps/952060/header.jpg"><div class="game-content"><h3>Resident Evil 3 Remake</h3><div class="price">السعر: 3000 د.ع</div></div></div>
+<div class="game-card"><img src="https://cdn.cloudflare.steamstatic.com/steam/apps/2050650/header.jpg"><div class="game-content"><h3>Resident Evil 4 Remake</h3><div class="price">السعر: 3000 د.ع</div></div></div>
+<div class="game-card"><img src="https://cdn.cloudflare.steamstatic.com/steam/apps/21690/header.jpg"><div class="game-content"><h3>Resident Evil 5</h3><div class="price">السعر: 3000 د.ع</div></div></div>
+<div class="game-card"><img src="https://cdn.cloudflare.steamstatic.com/steam/apps/221040/header.jpg"><div class="game-content"><h3>Resident Evil 6</h3><div class="price">السعر: 3000 د.ع</div></div></div>
+<div class="game-card"><img src="https://cdn.cloudflare.steamstatic.com/steam/apps/418370/header.jpg"><div class="game-content"><h3>Resident Evil 7 Biohazard</h3><div class="price">السعر: 3000 د.ع</div></div></div>
+<div class="game-card"><img src="https://cdn.cloudflare.steamstatic.com/steam/apps/1196590/header.jpg"><div class="game-content"><h3>Resident Evil Village</h3><div class="price">السعر: 4000 د.ع</div></div></div>
+<!-- Detroit Become Human -->
+<div class="game-card">
+<img src="https://cdn.cloudflare.steamstatic.com/steam/apps/1222140/header.jpg">
+<div class="game-content">
+<h3>Detroit: Become Human</h3>
+<div class="price">السعر: 4000 د.ع</div>
+</div>
+</div>
+
+<!-- Heavy Rain -->
+<div class="game-card">
+<img src="https://cdn.cloudflare.steamstatic.com/steam/apps/960910/header.jpg">
+<div class="game-content">
+<h3>Heavy Rain</h3>
+<div class="price">السعر: 3000 د.ع</div>
+</div>
+</div>
+
+<!-- A Plague Tale Innocence -->
+<div class="game-card">
+<img src="https://cdn.cloudflare.steamstatic.com/steam/apps/752590/header.jpg">
+<div class="game-content">
+<h3>A Plague Tale: Innocence</h3>
+<div class="price">السعر: 3000 د.ع</div>
+</div>
+</div>
+
+<!-- A Plague Tale Requiem -->
+<div class="game-card">
+<img src="https://cdn.cloudflare.steamstatic.com/steam/apps/1182900/header.jpg">
+<div class="game-content">
+<h3>A Plague Tale: Requiem</h3>
+<div class="price">السعر: 4000 د.ع</div>
+</div>
+</div>
+
+<!-- Life is Strange -->
+<div class="game-card">
+<img src="https://cdn.cloudflare.steamstatic.com/steam/apps/319630/header.jpg">
+<div class="game-content">
+<h3>Life is Strange</h3>
+<div class="price">السعر: 5000 د.ع</div>
+</div>
+</div>
+
+<!-- Life is Strange Before the Storm -->
+<div class="game-card">
+<img src="https://cdn.cloudflare.steamstatic.com/steam/apps/554620/header.jpg">
+<div class="game-content">
+<h3>Life is Strange: Before the Storm</h3>
+<div class="price">السعر: 5000 د.ع</div>
+</div>
+</div>
+
+<!-- Life is Strange 2 -->
+<div class="game-card">
+<img src="https://cdn.cloudflare.steamstatic.com/steam/apps/532210/header.jpg">
+<div class="game-content">
+<h3>Life is Strange 2</h3>
+<div class="price">السعر: 5000 د.ع</div>
+</div>
+</div>
+
+<!-- Life is Strange True Colors -->
+<div class="game-card">
+<img src="https://cdn.cloudflare.steamstatic.com/steam/apps/936790/header.jpg">
+<div class="game-content">
+<h3>Life is Strange: True Colors</h3>
+<div class="price">السعر: 5000 د.ع</div>
+</div>
+</div>
+
+<!-- Beyond Two Souls -->
+<div class="game-card">
+<img src="https://cdn.cloudflare.steamstatic.com/steam/apps/960990/header.jpg">
+<div class="game-content">
+<h3>Beyond: Two Souls</h3>
+<div class="price">السعر: 3000 د.ع</div>
+</div>
+</div>
+<!-- Skyrim Special Edition -->
+<div class="game-card">
+<img src="https://cdn.cloudflare.steamstatic.com/steam/apps/489830/header.jpg">
+<div class="game-content">
+<h3>Skyrim Special Edition</h3>
+<div class="price">السعر: 5000 د.ع</div>
+</div>
+</div>
+
+<!-- Fallout 4 -->
+<div class="game-card">
+<img src="https://cdn.cloudflare.steamstatic.com/steam/apps/377160/header.jpg">
+<div class="game-content">
+<h3>Fallout 4</h3>
+<div class="price">السعر: 3000 د.ع</div>
+</div>
+</div>
+
+<!-- Hogwarts Legacy -->
+<div class="game-card">
+<img src="https://cdn.cloudflare.steamstatic.com/steam/apps/990080/header.jpg">
+<div class="game-content">
+<h3>Hogwarts Legacy</h3>
+<div class="price">السعر: 3000 د.ع</div>
+</div>
+</div>
+
+<!-- Dragon’s Dogma 2 -->
+<div class="game-card">
+<img src="https://cdn.cloudflare.steamstatic.com/steam/apps/2054970/header.jpg">
+<div class="game-content">
+<h3>Dragon’s Dogma 2</h3>
+<div class="price">السعر: 3000 د.ع</div>
+</div>
+</div>
+
+<!-- Kingdom Come Deliverance -->
+<div class="game-card">
+<img src="https://cdn.cloudflare.steamstatic.com/steam/apps/379430/header.jpg">
+<div class="game-content">
+<h3>Kingdom Come: Deliverance</h3>
+<div class="price">السعر: 3000 د.ع</div>
+</div>
+</div>
+<!-- Shadow of the Tomb Raider -->
+<div class="game-card">
+<img src="https://cdn.cloudflare.steamstatic.com/steam/apps/750920/header.jpg">
+<div class="game-content">
+<h3>Shadow of the Tomb Raider</h3>
+<div class="price">السعر: 3000 د.ع</div>
+</div>
+</div>
+
+<!-- Days Gone -->
+<div class="game-card">
+<img src="https://cdn.cloudflare.steamstatic.com/steam/apps/1259420/header.jpg">
+<div class="game-content">
+<h3>Days Gone</h3>
+<div class="price">السعر: 3000 د.ع</div>
+</div>
+</div>
+<!-- Dark Souls Remastered -->
+<div class="game-card">
+<img src="https://cdn.cloudflare.steamstatic.com/steam/apps/570940/header.jpg">
+<div class="game-content">
+<h3>Dark Souls Remastered</h3>
+<div class="price">السعر: 3000 د.ع</div>
+</div>
+</div>
+
+<!-- Dark Souls 2 Scholar of the First Sin -->
+<div class="game-card">
+<img src="https://cdn.cloudflare.steamstatic.com/steam/apps/335300/header.jpg">
+<div class="game-content">
+<h3>Dark Souls 2: Scholar of the First Sin</h3>
+<div class="price">السعر: 3000 د.ع</div>
+</div>
+</div>
+
+<!-- Dark Souls 3 -->
+<div class="game-card">
+<img src="https://cdn.cloudflare.steamstatic.com/steam/apps/374320/header.jpg">
+<div class="game-content">
+<h3>Dark Souls 3</h3>
+<div class="price">السعر: 3000 د.ع</div>
+</div>
+</div>
+
+</div>
+
+<footer>
+للطلب عبر الانستغرام Obsidian_Store88 | Obsidian Store © 2026
+</footer>
+
+<script>
+function searchGames() {
+  let input = document.getElementById("searchInput").value.toLowerCase();
+  let cards = document.getElementsByClassName("game-card");
+
+  for (let i = 0; i < cards.length; i++) {
+    let title = cards[i].getElementsByTagName("h3")[0].innerText.toLowerCase();
+    cards[i].style.display = title.includes(input) ? "block" : "none";
+  }
+}
+</script>
+
+</body>
+</html>
